@@ -7,8 +7,6 @@
 import sys
 import os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
-#sys.path.insert(0, '/capstor/store/cscs/swissai/a131/xmcao/zhzhang/mace_mb/')
-#sys.path.insert(0, 'G:/newtrain/sai/mace_mb/')
 
 import ast
 import glob
